@@ -1,0 +1,91 @@
+<html><head>
+<title>Interface #1 )</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<style type="text/css">
+.on {z-index:1;visibility:visible;}
+.off {z-index:2;visibility:hidden}
+a {color:#FAC714}
+a:hover {color:#FAC714;text-decoration:overline}
+a:active {color:#D94282}
+a:visited {color:#8C008C;text-decoration:overline}
+</style>
+<script language="JavaScript">
+// preload des images
+var TabImg = new Array();
+function preloadImg() {
+var pic=preloadImg.arguments;
+for (var i=0;i<pic.length;i++){TabImg[i]=new Image;TabImg[i].src="images/"+pic[i]+".jpg";}}
+preloadImg("g1","g1on","g2","g2on","g3","g3on","g4","g4on","g5","g5on","g6","g6on","centre1","centre2","centre3","titre","titreg1","titreg2","titreg3","titreg4","titreg5","titreg6");
+
+function On(img)
+{if (document.all) document.all[img].style.visibility="visible";}
+
+function Off(img)
+{if (document.all) document.all[img].style.visibility="hidden";}
+
+function RollOn(img)
+{if (document.layers)
+{document.layers["bt"].document.images[img].src="images/"+img+"on.jpg";document.layers["titre"].document.images["titre"].src="images/titre"+img+".jpg";}
+else
+{document.images[img].src="images/"+img+"on.jpg";
+document.images["titre"].src="images/titre"+img+".jpg";}
+On(img+"c");}
+
+function RollOff(img)
+{if (document.layers)
+{document.layers["bt"].document.images[img].src="images/"+img+".jpg";document.layers["titre"].document.images["titre"].src="images/titre.jpg";}
+else
+{document.images[img].src="images/"+img+".jpg";
+document.images["titre"].src="images/titre.jpg";}
+Off(img+"c");}
+</script>
+
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+    <link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css">
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js" defer></script>
+    <script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script>
+</head>
+<body background="images/fond.gif" text="#FAC714">
+<div id="bt" style="position:absolute;left:21;top:60;z-index:2">
+<a href="page-1.htm" onMouseOver="RollOn('g1')" onMouseOut="RollOff('g1')"><img name="g1" src="images/g1.jpg" border=0 width=137 height=67></a><br>
+<a href="page-2.htm" onMouseOver="RollOn('g2')" onMouseOut="RollOff('g2')"><img name="g2" src="images/g2.jpg" border=0 width=137 height=68></a><br>
+<a href="page-3.htm" onMouseOver="RollOn('g3')" onMouseOut="RollOff('g3')"><img name="g3" src="images/g3.jpg" border=0 width=137 height=68></a><br>
+<a href="page-4.htm" onMouseOver="RollOn('g4')" onMouseOut="RollOff('g4')"><img name="g4" src="images/g4.jpg" border=0 width=137 height=69></a><br>
+<a href="page-5.htm" onMouseOver="RollOn('g5')" onMouseOut="RollOff('g5')"><img name="g5" src="images/g5.jpg" border=0 width=137 height=68></a><br>
+<a href="page-6.htm" onMouseOver="RollOn('g6')" onMouseOut="RollOff('g6')"><img name="g6" src="images/g6.jpg" border=0 width=137 height=68></a></div>
+
+<!-- images fixes des câbles -->
+<div style="position:absolute;left:158;top:89"><img src="images/cable-1.jpg" border=0 width=35 height=27></div>
+<div style="position:absolute;left:158;top:157"><img src="images/cable-25.jpg" border=0 width=35 height=214></div>
+<div style="position:absolute;left:158;top:416"><img src="images/cable-6.jpg" border=0 width=35 height=26></div>
+
+<div style="position:absolute;left:193;top:47">
+<img src="images/centre1.jpg" border=0 width=242 height=195><br>
+<img src="images/centre2.jpg" border=0 width=136 height=76><br>
+<img src="images/centre3.jpg" border=0 width=182 height=192></div>
+
+<div id="titre" style="position:absolute;left:337;top:239"><img name="titre" src="images/titre.jpg" border=0 width=314 height=76></div>
+
+<!-- Rollover des câbles -->
+<div class="off" id="g1c" style="position:absolute;left:158;top:89;z-index:1"><img src="images/cable-1.gif" border=0 width=35 height=27></div>
+<div class="off" id="g2c" style="position:absolute;left:158;top:157;z-index:1"><img src="images/cable-2.gif" border=0 width=36 height=27></div>
+<div class="off" id="g3c" style="position:absolute;left:158;top:225;z-index:1"><img src="images/cable-3.gif" border=0 width=36 height=27></div>
+<div class="off" id="g4c" style="position:absolute;left:158;top:278;z-index:1"><img src="images/cable-4.gif" border=0 width=36 height=26></div>
+<div class="off" id="g5c" style="position:absolute;left:158;top:346;z-index:1"><img src="images/cable-5.gif" border=0 width=36 height=26></div>
+<div class="off" id="g6c" style="position:absolute;left:158;top:416;z-index:1"><img src="images/cable-6.gif" border=0 width=35 height=26></div>
+
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css"><script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social --> 
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+    </ul> 
+  </nav>
+</body></html>

@@ -1,0 +1,12 @@
+a {color:#FEFFB3; text-decoration:none}
+a:hover {color:#FEFFB3;text-decoration:overline}
+a:active {color:#FEFFB3}
+a:visited {color:#B08318;text-decoration:none}
+body {background:#04295C;color:#C2C0C0;font-family:Comic Sans MS,Arial;font-size:9pt;margin-top=2px;scrollbar-shadow-color:#04295C;scrollbar-highlight-color:#04295C;scrollbar-face-color:#04295C;scrollbar-arrow-color:#B08318;scrollbar-track-color: #04295C;scrollbar-3dlight-color: #B08318;scrollbar-darkshadow-color: #B08318}
+img {border:none}
+p {margin-right:2em;margin-left:2em}
+table {border:none;border-collapse:collapse}
+td {font-size:9pt;font-color:white; padding:0px;margin-right:2em;margin-left:2em}
+ 
+ 
+ 
